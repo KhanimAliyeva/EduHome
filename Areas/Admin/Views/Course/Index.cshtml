@@ -1,0 +1,91 @@
+﻿@model List<GetCourseVM>
+
+<div class="container my-3">
+    <div class="row">
+        <div class="mb-4 col-4">
+            <a class="btn btn-success btn-lg"
+               asp-area="Admin"
+               asp-controller="Course"
+               asp-action="Create">
+                Create New Course
+            </a>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Id</th>
+                        <th>Title</th>
+                        <th>Description</th>
+                        <th>Price</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var course in Model ?? Enumerable.Empty<GetCourseVM>())
+                    {
+                        <tr>
+                            <td>@course.Id</td>
+                            <td>@course.Title</td>
+                            <td>@course.Description</td>
+                            <td>@course.Price.ToString("0.00") ₼</td>
+                            <td>
+                                <a class="btn btn-primary"
+                                   asp-area="Admin"
+                                   asp-controller="Course"
+                                   asp-action="Detail"
+                                   asp-route-id="@course.Id">
+                                    Detail
+                                </a>
+
+                                <a class="btn btn-warning"
+                                   asp-area="Admin"
+                                   asp-controller="Course"
+                                   asp-action="Update"
+                                   asp-route-id="@course.Id">
+                                    Update
+                                </a>
+
+                                <a class="btn btn-danger deleteBtn"
+                                   asp-area="Admin"
+                                   asp-controller="Course"
+                                   asp-action="Delete"
+                                   asp-route-id="@course.Id">
+                                    Delete
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script>
+    const deleteButtons = document.querySelectorAll(".deleteBtn");
+
+    deleteButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault();
+
+            Swal.fire({
+                title: "Are you sure?",
+                text: "You won't be able to revert this!",
+                icon: "warning",
+                showCancelButton: true,
+                confirmButtonColor: "#3085d6",
+                cancelButtonColor: "#d33",
+                confirmButtonText: "Yes, delete it!"
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    window.location.href = btn.href;
+                }
+            });
+        });
+    });
+</script>

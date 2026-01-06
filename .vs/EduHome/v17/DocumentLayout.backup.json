@@ -1,0 +1,481 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\visual studio 2025\\EduHome\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\areas\\admin\\views\\course\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:areas\\admin\\views\\course\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\areas\\admin\\views\\course\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:areas\\admin\\views\\course\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\areas\\admin\\views\\course\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:areas\\admin\\views\\course\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\viewmodels\\createcoursevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:viewmodels\\createcoursevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\viewmodels\\getcoursevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:viewmodels\\getcoursevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\areas\\admin\\views\\course\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:areas\\admin\\views\\course\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\areas\\admin\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:areas\\admin\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\areas\\admin\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:areas\\admin\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\helpers\\extensionmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:helpers\\extensionmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\eduhome.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:eduhome.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\viewmodels\\updatecoursevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:viewmodels\\updatecoursevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\models\\coursestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:models\\coursestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\models\\courseimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:models\\courseimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\context\\apdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:context\\apdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:models\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|d:\\visual studio 2025\\eduhome\\migrations\\20260106055537_tablesadded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{498A9799-DFDD-4249-B05A-B7741E61C07E}|EduHome.csproj|solutionrelative:migrations\\20260106055537_tablesadded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Views\\Course\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Course\\Detail.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Views\\Course\\Detail.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Course\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T06:48:00.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Views\\Course\\Update.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Course\\Update.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Views\\Course\\Update.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Course\\Update.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAArwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T06:47:50.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Views\\Course\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Course\\Create.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Views\\Course\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Course\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T06:47:42.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Views\\Course\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Course\\Index.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Views\\Course\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Course\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T06:47:22.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetCourseVM.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\ViewModels\\GetCourseVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\GetCourseVM.cs",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\ViewModels\\GetCourseVM.cs",
+              "RelativeToolTip": "ViewModels\\GetCourseVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:28:51.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdateCourseVM.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\ViewModels\\UpdateCourseVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\UpdateCourseVM.cs",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\ViewModels\\UpdateCourseVM.cs",
+              "RelativeToolTip": "ViewModels\\UpdateCourseVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:28:33.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateCourseVM.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\ViewModels\\CreateCourseVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\CreateCourseVM.cs",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\ViewModels\\CreateCourseVM.cs",
+              "RelativeToolTip": "ViewModels\\CreateCourseVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:27:57.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\CourseController.cs",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAAANoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:24:09.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\_ViewImports.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T06:18:54.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExtensionMethods.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Helpers\\ExtensionMethods.cs",
+              "RelativeDocumentMoniker": "Helpers\\ExtensionMethods.cs",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Helpers\\ExtensionMethods.cs",
+              "RelativeToolTip": "Helpers\\ExtensionMethods.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T06:39:15.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T06:18:44.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAqwPoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T06:01:20.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAADUBAAAAAAAAAAAAABkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T06:00:52.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EduHome.csproj",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\EduHome.csproj",
+              "RelativeDocumentMoniker": "EduHome.csproj",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\EduHome.csproj",
+              "RelativeToolTip": "EduHome.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-06T05:16:56.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:59:03.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-06T05:57:32.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20260106055537_TablesAdded.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Migrations\\20260106055537_TablesAdded.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260106055537_TablesAdded.cs",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Migrations\\20260106055537_TablesAdded.cs",
+              "RelativeToolTip": "Migrations\\20260106055537_TablesAdded.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:55:38.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:53:53.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-06T05:53:13.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CourseImage.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Models\\CourseImage.cs",
+              "RelativeDocumentMoniker": "Models\\CourseImage.cs",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Models\\CourseImage.cs",
+              "RelativeToolTip": "Models\\CourseImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:47:05.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CourseStudent.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Models\\CourseStudent.cs",
+              "RelativeDocumentMoniker": "Models\\CourseStudent.cs",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Models\\CourseStudent.cs",
+              "RelativeToolTip": "Models\\CourseStudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:46:59.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ApDbContext.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Context\\ApDbContext.cs",
+              "RelativeDocumentMoniker": "Context\\ApDbContext.cs",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Context\\ApDbContext.cs",
+              "RelativeToolTip": "Context\\ApDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:17:08.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Models\\Student.cs",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Models\\Student.cs",
+              "RelativeToolTip": "Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:15:35.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Models\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Models\\Common\\BaseEntity.cs",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Models\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "Models\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:14:44.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "Models\\Course.cs",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Models\\Course.cs",
+              "RelativeToolTip": "Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T05:14:19.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T18:23:23.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAawFEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T18:27:35.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\visual studio 2025\\EduHome\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\visual studio 2025\\EduHome\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAANoAAAAAAAAAAAAawOoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-05T18:24:22.657Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
